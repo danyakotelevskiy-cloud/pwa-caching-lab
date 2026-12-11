@@ -1,0 +1,17 @@
+{
+  "name": "pwa-caching-lab",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 4.6: PWA, Web App Manifest, Service Worker и стратегии кэширования",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

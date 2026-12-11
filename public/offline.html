@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f1f1f" />
+    <title>Нет подключения — DevPulse</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="offline-wrap">
+      <section class="panel offline-card">
+        <span class="badge badge-offline">Вы офлайн</span>
+        <h1>Страница недоступна без интернета</h1>
+        <p>
+          Запрошенный адрес не был сохранён в кэше. Вы можете повторить попытку
+          или вернуться на главную страницу дайджеста, которая работает автономно.
+        </p>
+        <div class="offline-actions">
+          <button
+            type="button"
+            class="btn btn-primary"
+            onclick="window.location.reload()"
+          >
+            Попробовать снова
+          </button>
+          <a href="/" class="btn">На главную</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

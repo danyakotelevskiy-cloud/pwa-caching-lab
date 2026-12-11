@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f1f1f" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <title>DevPulse — Технический дайджест</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <img src="/icons/icon-192.png" alt="DevPulse" class="brand-icon" />
+          <div>
+            <h1>DevPulse — Технический дайджест</h1>
+            <p class="subtitle">PWA · Service Worker · Cache-First / Network-First / SWR</p>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <span id="net-status" class="badge badge-online">Онлайн</span>
+          <span id="sw-status" class="badge badge-neutral">SW: инициализация...</span>
+          <button id="refresh-btn" type="button" class="btn">
+            Обновить данные
+          </button>
+          <button id="install-btn" type="button" class="btn btn-primary" hidden>
+            Установить приложение
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="grid-two">
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h2>Новости (Network-First)</h2>
+              <p class="meta-line">
+                Время ответа сервера: <strong id="news-time">—</strong>
+                <span id="news-latency" class="latency"></span>
+              </p>
+            </div>
+            <span class="badge badge-strategy">Network-First</span>
+          </div>
+          <div id="news-list" class="cards-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h2>Шпаргалки и советы (Stale-While-Revalidate)</h2>
+              <p class="meta-line">
+                Обновлено: <strong id="tips-time">—</strong>
+                <span id="tips-latency" class="latency"></span>
+              </p>
+            </div>
+            <span class="badge badge-strategy">Stale-While-Revalidate</span>
+          </div>
+          <div id="tips-list" class="cards-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
